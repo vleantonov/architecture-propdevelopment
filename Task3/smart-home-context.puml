@@ -1,0 +1,46 @@
+@startuml smart-home-context
+!include <C4/C4_Context>
+title PropDevelopment — C4 Context · Умный дом\nВидеозвонок, вход по лицу и въезд по номеру автомобиля
+LAYOUT_TOP_DOWN()
+skinparam backgroundColor #FFFFFF
+skinparam linetype ortho
+skinparam nodesep 220
+skinparam ranksep 205
+skinparam padding 10
+skinparam ArrowFontSize 13
+skinparam maxMessageSize 280
+skinparam wrapWidth 260
+skinparam packageTitleAlignment left
+AddRelTag("async", $lineStyle=DashedLine())
+
+Person(visitor, "Гость", "Посетитель у входа в подъезд")
+Person(resident, "Собственник или жилец", "Право доступа подтверждено. Может входить по лицу")
+Person(driver, "Водитель", "Въезжает во двор на автомобиле")
+
+System(pd, "PropDevelopment", "Проверяет права и разрешает открытие. Включает текущее мобильное приложение")
+System_Ext(push, "APNs / FCM", "Доставляют уведомления на телефон жильца")
+System_Ext(door, "Интеллектуальный домофон", "Поддерживает видеосвязь и управляет замком входной двери")
+System_Ext(partner, "Платформа «Умный дом»", "Партнёр распознаёт лица и номера машин, передаёт команды устройствам")
+System_Ext(gate, "Интеллектуальный шлагбаум", "Камера снимает номер машины. Шлагбаум открывается по команде")
+
+Lay_R(visitor, pd)
+Lay_R(pd, driver)
+Lay_R(resident, push)
+Lay_D(resident, pd)
+Lay_D(pd, partner)
+Lay_D(driver, gate)
+Lay_D(visitor, door)
+Lay_R(door, partner)
+Lay_R(partner, gate)
+
+Rel_D(visitor, door, "Вызывает жильца")
+Rel_D(resident, pd, "Принимает видеозвонок, открывает\nдверь или шлагбаум", "Мобильное приложение")
+Rel_D(driver, gate, "Подъезжает к шлагбауму")
+Rel_U(pd, push, "Сигнал вызова", $tags="async")
+Rel_L(push, resident, "Уведомление о звонке", $tags="async")
+BiRel_D(pd, partner, "↓ Команды и разрешения\n↑ Вызовы и запросы доступа\n↑ Результаты открытия", "Временный видеосеанс")
+BiRel_R(door, partner, "Звонок, видео, фото лица →\n← Открытие двери")
+BiRel_R(partner, gate, "Открытие шлагбаума →\n← Кадр с номером")
+
+footer Для автоматического открытия PropDevelopment проверяет право доступа онлайн и выдаёт разрешение.\nКоманды из приложения проходят через PropDevelopment. Серый цвет — внешние системы. Пунктир — доставка уведомления о видеозвонке.
+@enduml

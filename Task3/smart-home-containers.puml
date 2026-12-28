@@ -1,0 +1,76 @@
+@startuml smart-home-containers
+!include <C4/C4_Container>
+title PropDevelopment — C4 Containers · Умный дом\nМобильное приложение, сервисы ЖКУ и платформа партнёра
+LAYOUT_TOP_DOWN()
+skinparam backgroundColor #FFFFFF
+skinparam linetype ortho
+skinparam nodesep 210
+skinparam ranksep 156
+skinparam ArrowFontSize 13
+skinparam maxMessageSize 280
+skinparam wrapWidth 260
+skinparam packageTitleAlignment left
+skinparam legendFontColor #333333
+skinparam legendBackgroundColor #FFFFFF
+skinparam legendBorderColor #CCCCCC
+AddElementTag("new", $bgColor="#28744C", $fontColor="#FFFFFF", $borderColor="#205F3E")
+AddElementTag("changed", $bgColor="#438DD5", $fontColor="#FFFFFF", $borderColor="#3172B1")
+AddRelTag("smart", $textColor="#205F3E", $lineColor="#28744C")
+AddRelTag("event", $textColor="#205F3E", $lineColor="#28744C", $lineStyle=DashedLine())
+
+Person(resident, "Собственник или жилец", "Имеет подтверждённое право доступа")
+' Отступ в названии отделяет подпись от стрелки пользователя.
+System_Boundary(pd, "                     PropDevelopment") {
+    Container(mobile, "Мобильная витрина", "iOS / Android", "Видеовызов и управление доступом в текущем приложении", $tags="changed")
+    Container(auth, "auth-service-1", "Keycloak", "Вход пользователя и выдача токенов")
+    Container(core, "tenant-core-app", "Kotlin / Spring Boot", "Принимает запросы приложения и возвращает состояние вызова", $tags="changed")
+    Container(home, "smart-home-app", "Kotlin / Spring Boot", "Проверяет право на открытие, выдаёт сеансы и обрабатывает события", $tags="new")
+    Container(crm, "CRM собственников", "Kotlin / Spring Boot", "Подтверждает актуальную связь жильца с домом и квартирой", $tags="changed")
+    ContainerDb(db, "smart-home-db", "PostgreSQL", "Права, ссылки на согласия, команды и журнал событий", $tags="new")
+    Container(edge, "partner-gateway", "Envoy", "Проверяет партнёра и ограничивает доступ к методам API", $tags="new")
+}
+System_Ext(push, "APNs / FCM", "Доставляют уведомление о вызове")
+System_Ext(partner, "Платформа «Умный дом»", "Распознаёт лица и номера машин. Передаёт устройствам разрешённые команды")
+System_Ext(door, "Интеллектуальный домофон", "Видеозвонок и открытие двери")
+System_Ext(gate, "Интеллектуальный шлагбаум", "Камера и управление въездом")
+
+Lay_D(resident, mobile)
+Lay_R(partner, edge)
+Lay_R(edge, home)
+Lay_R(home, push)
+Lay_D(mobile, auth)
+Lay_D(auth, edge)
+Lay_R(mobile, core)
+Lay_D(core, home)
+Lay_D(home, crm)
+Lay_D(home, db)
+Lay_R(crm, db)
+Lay_D(door, partner)
+Lay_R(partner, gate)
+
+Rel_D(resident, mobile, "Отвечает на звонки, открывает\nдверь или шлагбаум")
+Rel_D(mobile, auth, "Вход", "OIDC · Code + PKCE")
+Rel_R(mobile, core, "Команды и состояние", "REST / HTTPS", $tags="smart")
+Rel_D(core, home, "Сеансы\nи команды", "REST / HTTPS", $tags="smart")
+Rel_D(home, crm, "Проверка права на объект", "REST / HTTPS", $tags="smart")
+Rel_D(home, db, "Права и журнал", "SQL / TLS", $tags="smart")
+BiRel_L(home, edge, "Команды и права", "HTTPS / mTLS", $tags="smart")
+BiRel_L(edge, partner, "Команды, сеансы, отзыв →\n← Проверка права доступа", "OAuth 2.0 / mTLS", $tags="smart")
+Rel_R(partner, edge, "Вызов, результат", "Webhook", $tags="event")
+Rel_R(edge, home, "События", "Webhook", $tags="event")
+Rel_R(home, push, "Вызов", "HTTPS", $tags="event")
+Rel_U(push, mobile, "Вызов", "Push", $tags="event")
+Rel_L(mobile, partner, "<back:white>Регистрация лица и госномера</back>\n<back:white>Аудио и видео</back>", "<back:white>HTTPS / WebRTC</back>", $tags="smart")
+BiRel_D(door, partner, "Звонок, видео и открытие двери", $tags="smart")
+BiRel_R(partner, gate, "Снимок номера\nи открытие въезда", $tags="smart")
+
+legend left
+|= Обозначение |= Значение |
+| <#28744C><color:white>Зелёный</color> | Новый контейнер PropDevelopment |
+| <#438DD5><color:white>Синий</color> | Существующий контейнер. Метка «changed» указывает на доработку |
+| <#999999><color:white>Серый</color> | Внешняя система |
+| <color:#28744C>Зелёная связь</color> | Новое взаимодействие. Пунктиром показаны события |
+endlegend
+
+footer Для регистрации и медиасвязи приложение получает одноразовый доступ к платформе. Все команды открытия проходят проверку в smart-home-app.
+@enduml
