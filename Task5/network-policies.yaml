@@ -1,0 +1,144 @@
+# Нужен сетевой плагин с поддержкой NetworkPolicy, например Calico.
+# Подготовка в отдельном namespace:
+# kubectl create namespace pd-task5
+# kubectl apply -f network-policies.yaml
+# for role in front-end back-end-api admin-front-end admin-back-end-api; do
+#   kubectl -n pd-task5 run "${role}-app" --image=nginx --labels "role=$role" --expose --port 80
+# done
+# kubectl -n pd-task5 wait --for=condition=Ready pod --all --timeout=120s
+#
+# Проверка из front-end-app. Первый запрос должен получить HTTP 200, второй — тайм-аут.
+# kubectl -n pd-task5 exec front-end-app -- curl -I --max-time 2 http://back-end-api-app
+# kubectl -n pd-task5 exec front-end-app -- curl -I --max-time 2 http://admin-back-end-api-app
+# Pod без роли не должен получить ответ ни от одного из четырёх сервисов.
+# kubectl -n pd-task5 run "test-$RANDOM" --restart=Never --rm -it --image=alpine -- sh
+# wget -qO- --timeout=2 http://back-end-api-app
+#
+# Проверено по DNS-именам Service и по IP Pod на TCP/80.
+# Источник → цель       front-end   back-end-api   admin-front-end   admin-back-end-api
+# front-end                 —          200             тайм-аут           тайм-аут
+# back-end-api             200          —              тайм-аут           тайм-аут
+# admin-front-end        тайм-аут    тайм-аут             —                  200
+# admin-back-end-api     тайм-аут    тайм-аут            200                  —
+# podSelector без namespaceSelector выбирает партнёра только внутри pd-task5.
+
+# Изоляция по умолчанию распространяется и на новые Pod без метки role.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny-all
+  namespace: pd-task5
+spec:
+  podSelector: {}
+  policyTypes: [Ingress, Egress]
+---
+# Имена сервисов должны по-прежнему разрешаться через CoreDNS.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-dns
+  namespace: pd-task5
+spec:
+  podSelector: {}
+  policyTypes: [Egress]
+  egress:
+    - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: kube-system
+          podSelector:
+            matchLabels:
+              k8s-app: kube-dns
+      ports:
+        - {protocol: UDP, port: 53}
+        - {protocol: TCP, port: 53}
+---
+# Пользовательский интерфейс ↔ пользовательский API
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-front-end
+  namespace: pd-task5
+spec:
+  podSelector:
+    matchLabels: {role: front-end}
+  policyTypes: [Ingress, Egress]
+  ingress:
+    - from:
+        - podSelector:
+            matchLabels: {role: back-end-api}
+      ports:
+        - {protocol: TCP, port: 80}
+  egress:
+    - to:
+        - podSelector:
+            matchLabels: {role: back-end-api}
+      ports:
+        - {protocol: TCP, port: 80}
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-back-end-api
+  namespace: pd-task5
+spec:
+  podSelector:
+    matchLabels: {role: back-end-api}
+  policyTypes: [Ingress, Egress]
+  ingress:
+    - from:
+        - podSelector:
+            matchLabels: {role: front-end}
+      ports:
+        - {protocol: TCP, port: 80}
+  egress:
+    - to:
+        - podSelector:
+            matchLabels: {role: front-end}
+      ports:
+        - {protocol: TCP, port: 80}
+---
+# Административный интерфейс ↔ административный API
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-admin-front-end
+  namespace: pd-task5
+spec:
+  podSelector:
+    matchLabels: {role: admin-front-end}
+  policyTypes: [Ingress, Egress]
+  ingress:
+    - from:
+        - podSelector:
+            matchLabels: {role: admin-back-end-api}
+      ports:
+        - {protocol: TCP, port: 80}
+  egress:
+    - to:
+        - podSelector:
+            matchLabels: {role: admin-back-end-api}
+      ports:
+        - {protocol: TCP, port: 80}
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-admin-back-end-api
+  namespace: pd-task5
+spec:
+  podSelector:
+    matchLabels: {role: admin-back-end-api}
+  policyTypes: [Ingress, Egress]
+  ingress:
+    - from:
+        - podSelector:
+            matchLabels: {role: admin-front-end}
+      ports:
+        - {protocol: TCP, port: 80}
+  egress:
+    - to:
+        - podSelector:
+            matchLabels: {role: admin-front-end}
+      ports:
+        - {protocol: TCP, port: 80}

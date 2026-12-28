@@ -1,0 +1,421 @@
+<mxfile host="65bd71144e">
+    <diagram id="propdevelopment-data-security" name="Безопасность данных">
+        <mxGraphModel dx="1005" dy="740" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1300" background="#FFFFFF" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="security" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=44;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=0;spacingRight=0;fillColor=#122D47;strokeColor=none;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#B3D7F2;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;PropDevelopment&lt;/div&gt;&lt;div style=&quot;font-size:30px;color:#FFFFFF;font-weight:700;margin-top:6px;line-height:1.2&quot;&gt;Безопасность данных&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="100" width="426" x="987" y="600" as="geometry"/>
+                </mxCell>
+                <mxCell id="public" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=32;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=0;spacingRight=0;fillColor=#006D69;strokeColor=none;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:22px;color:#FFFFFF;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Публичные данные&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#FFFFFF;font-weight:400;margin-top:6px;line-height:1.2&quot;&gt;Доступны всем после публикации&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="84" width="352" x="824" y="474" as="geometry"/>
+                </mxCell>
+                <mxCell id="public-data" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=32;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=21;spacingRight=21;fillColor=#EFFAF7;strokeColor=#7ABEB3;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:15px;color:#006D69;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;ВИТРИНА ПРОДАЖ&lt;/div&gt;&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:5px;line-height:1.24&quot;&gt;Описания жилых комплексов, адреса, площади и планировки квартир.&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#006D69;font-weight:700;margin-top:18px;line-height:1.2&quot;&gt;КАТАЛОГ ОБЪЕКТОВ&lt;/div&gt;&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:5px;line-height:1.24&quot;&gt;Опубликованные цены и сведения о наличии квартир без данных о покупателях.&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#006D69;font-weight:700;margin-top:18px;line-height:1.2&quot;&gt;ОНЛАЙН-ТУР&lt;/div&gt;&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:5px;line-height:1.24&quot;&gt;Открытые 3D-туры и фотографии квартир без истории просмотров.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="374" width="352" x="824" y="56" as="geometry"/>
+                </mxCell>
+                <mxCell id="security--public" edge="1" parent="1" source="security" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#006D69;strokeWidth=3.5;startArrow=none;endArrow=block;endFill=1;endSize=9;exitX=0.25;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="public">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1093.5" y="582"/>
+                            <mxPoint x="1000" y="582"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="public--public-data" edge="1" parent="1" source="public" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#006D69;strokeWidth=2.8;startArrow=none;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="public-data">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="public-risk-1" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#E7F7F1;strokeColor=#8CC9B4;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:19px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Утечка данных&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#116451;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Незначительный&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="512" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="public-risk-1-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;Копия открытой карточки квартиры не раскрывает новых сведений. Её уже может просмотреть любой посетитель витрины.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="40" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="public-data--public-risk-1" edge="1" parent="1" source="public-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#006D69;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.08556;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="public-risk-1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="791" y="88"/>
+                            <mxPoint x="789" y="88"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="public-risk-1--public-risk-1-why" edge="1" parent="1" source="public-risk-1" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="public-risk-1-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="public-risk-2" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FFF3DA;strokeColor=#E8BD71;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:19px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Потеря данных&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#884500;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Значительный&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="512" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="public-risk-2-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;Если каталог удалён, клиенты не смогут выбрать квартиру до восстановления данных из резервной копии.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="40" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="public-data--public-risk-2" edge="1" parent="1" source="public-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#006D69;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.315;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="public-risk-2">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="791" y="174"/>
+                            <mxPoint x="789" y="198"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="public-risk-2--public-risk-2-why" edge="1" parent="1" source="public-risk-2" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="public-risk-2-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="public-risk-3" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FFF3DA;strokeColor=#E8BD71;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:19px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Искажение данных&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#884500;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Значительный&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="512" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="public-risk-3-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;Из-за подмены цены на витрине клиент может отказаться от брони, когда узнает реальную стоимость квартиры.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="40" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="public-data--public-risk-3" edge="1" parent="1" source="public-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#006D69;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.525;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="public-risk-3">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="791" y="252"/>
+                            <mxPoint x="789" y="308"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="public-risk-3--public-risk-3-why" edge="1" parent="1" source="public-risk-3" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="public-risk-3-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="public-risk-4" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FFF3DA;strokeColor=#E8BD71;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:17px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Некачественные данные&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#884500;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Значительный&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="512" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="public-risk-4-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;Без площади и планировки трудно сравнить квартиры. Покупатель может уйти с витрины, так и не выбрав объект.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="40" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="public-data--public-risk-4" edge="1" parent="1" source="public-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#006D69;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.735;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="public-risk-4">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="791" y="331"/>
+                            <mxPoint x="789" y="418"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="public-risk-4--public-risk-4-why" edge="1" parent="1" source="public-risk-4" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="public-risk-4-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="public-risk-5" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FFF3DA;strokeColor=#E8BD71;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:17px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Обесценивание данных&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#884500;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Значительный&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="512" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="public-risk-5-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;При задержке обновлений витрина предлагает уже проданные квартиры. Клиент не сможет забронировать выбранный объект.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="40" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="public-data--public-risk-5" edge="1" parent="1" source="public-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#006D69;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.91;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="public-risk-5">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="791" y="396"/>
+                            <mxPoint x="789" y="528"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="public-risk-5--public-risk-5-why" edge="1" parent="1" source="public-risk-5" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="public-risk-5-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=32;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=0;spacingRight=0;fillColor=#24559C;strokeColor=none;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:22px;color:#FFFFFF;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Внутренние данные&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#FFFFFF;font-weight:400;margin-top:6px;line-height:1.2&quot;&gt;Для сотрудников по рабочей задаче&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="84" width="352" x="1224" y="474" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal-data" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=32;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=21;spacingRight=21;fillColor=#EFF5FF;strokeColor=#94B1E2;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:15px;color:#24559C;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;ПРОДАЖИ И ЖКУ&lt;/div&gt;&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:5px;line-height:1.24&quot;&gt;Черновики карточек объектов и рабочие графики ремонта без сведений о жильцах.&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#24559C;font-weight:700;margin-top:18px;line-height:1.2&quot;&gt;АНАЛИТИКА BI&lt;/div&gt;&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:5px;line-height:1.24&quot;&gt;Сводные показатели спроса и продаж по жилым комплексам без детализации до покупателя.&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#24559C;font-weight:700;margin-top:18px;line-height:1.2&quot;&gt;ИНТЕГРАЦИИ&lt;/div&gt;&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:5px;line-height:1.24&quot;&gt;Схемы потоков данных, описания API и форматы сообщений Kafka без ключей и реальных записей.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="374" width="352" x="1224" y="56" as="geometry"/>
+                </mxCell>
+                <mxCell id="security--internal" edge="1" parent="1" source="security" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#24559C;strokeWidth=3.5;startArrow=none;endArrow=block;endFill=1;endSize=9;exitX=0.75;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="internal">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1306.5" y="582"/>
+                            <mxPoint x="1400" y="582"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="internal--internal-data" edge="1" parent="1" source="internal" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#24559C;strokeWidth=2.8;startArrow=none;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="internal-data">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal-risk-1" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FFF3DA;strokeColor=#E8BD71;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:19px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Утечка данных&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#884500;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Значительный&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="1650" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal-risk-1-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;Из черновиков каталога конкуренты могут узнать о старте продаж новых объектов и раньше запустить свои акции.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="1922" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal-data--internal-risk-1" edge="1" parent="1" source="internal-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#24559C;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.08556;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="internal-risk-1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1609" y="88"/>
+                            <mxPoint x="1611" y="88"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="internal-risk-1--internal-risk-1-why" edge="1" parent="1" source="internal-risk-1" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="internal-risk-1-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal-risk-2" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FFF3DA;strokeColor=#E8BD71;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:19px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Потеря данных&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#884500;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Значительный&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="1650" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal-risk-2-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;Потеряв график ремонта, управляющая компания рискует сорвать выезд бригады, пока восстанавливает расписание.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="1922" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal-data--internal-risk-2" edge="1" parent="1" source="internal-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#24559C;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.315;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="internal-risk-2">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1609" y="174"/>
+                            <mxPoint x="1611" y="198"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="internal-risk-2--internal-risk-2-why" edge="1" parent="1" source="internal-risk-2" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="internal-risk-2-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal-risk-3" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FFF3DA;strokeColor=#E8BD71;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:19px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Искажение данных&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#884500;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Значительный&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="1650" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal-risk-3-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;Если завысить число броней в отчёте BI, отдел продаж может поднять цены на квартиры с низким спросом.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="1922" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal-data--internal-risk-3" edge="1" parent="1" source="internal-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#24559C;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.525;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="internal-risk-3">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1609" y="252"/>
+                            <mxPoint x="1611" y="308"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="internal-risk-3--internal-risk-3-why" edge="1" parent="1" source="internal-risk-3" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="internal-risk-3-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal-risk-4" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FFF3DA;strokeColor=#E8BD71;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:17px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Некачественные данные&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#884500;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Значительный&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="1650" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal-risk-4-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;Дубли из разных точек регистрации завышают число покупателей в BI. Отдел продаж переоценивает спрос.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="1922" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal-data--internal-risk-4" edge="1" parent="1" source="internal-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#24559C;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.735;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="internal-risk-4">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1609" y="331"/>
+                            <mxPoint x="1611" y="418"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="internal-risk-4--internal-risk-4-why" edge="1" parent="1" source="internal-risk-4" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="internal-risk-4-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal-risk-5" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FFF3DA;strokeColor=#E8BD71;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:17px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Обесценивание данных&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#884500;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Значительный&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="1650" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal-risk-5-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;Если команда изменила API и не обновила описание, другой сервис может перестать принимать новые сведения о ремонте.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="1922" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="internal-data--internal-risk-5" edge="1" parent="1" source="internal-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#24559C;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.91;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="internal-risk-5">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1609" y="396"/>
+                            <mxPoint x="1611" y="528"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="internal-risk-5--internal-risk-5-why" edge="1" parent="1" source="internal-risk-5" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="internal-risk-5-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="confidential" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=32;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=0;spacingRight=0;fillColor=#5D4199;strokeColor=none;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:22px;color:#FFFFFF;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Конфиденциальные данные&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#FFFFFF;font-weight:400;margin-top:6px;line-height:1.2&quot;&gt;Только для участников операции&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="84" width="352" x="824" y="742" as="geometry"/>
+                </mxCell>
+                <mxCell id="confidential-data" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=32;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=21;spacingRight=21;fillColor=#F6F2FF;strokeColor=#B7A1E2;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:15px;color:#5D4199;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;ПОКУПАТЕЛИ И CRM&lt;/div&gt;&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:5px;line-height:1.24&quot;&gt;ФИО, телефон, почта, расширенная анкета, брони и результаты осмотров.&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#5D4199;font-weight:700;margin-top:18px;line-height:1.2&quot;&gt;ОНЛАЙН-СДЕЛКА&lt;/div&gt;&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:5px;line-height:1.24&quot;&gt;Данные сделки и ответы госорганов о регистрации права собственности.&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#5D4199;font-weight:700;margin-top:18px;line-height:1.2&quot;&gt;ЖКУ И ФИНАНСЫ&lt;/div&gt;&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:5px;line-height:1.24&quot;&gt;Связь собственника с квартирой, начисления, платежи, бухгалтерские документы и события умного дома.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="374" width="352" x="824" y="870" as="geometry"/>
+                </mxCell>
+                <mxCell id="security--confidential" edge="1" parent="1" source="security" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#5D4199;strokeWidth=3.5;startArrow=none;endArrow=block;endFill=1;endSize=9;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="confidential">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1093.5" y="718"/>
+                            <mxPoint x="1000" y="718"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="confidential--confidential-data" edge="1" parent="1" source="confidential" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#5D4199;strokeWidth=2.8;startArrow=none;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="confidential-data">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="confidential-risk-1" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FDECF0;strokeColor=#E69CAC;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:19px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Утечка данных&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#A02139;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="512" y="724" as="geometry"/>
+                </mxCell>
+                <mxCell id="confidential-risk-1-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;Клиенты уже видят чужое ФИО в кабинете. Через API одна управляющая компания может читать данные жильцов другой компании.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="40" y="724" as="geometry"/>
+                </mxCell>
+                <mxCell id="confidential-data--confidential-risk-1" edge="1" parent="1" source="confidential-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#5D4199;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.09;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="confidential-risk-1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="791" y="904"/>
+                            <mxPoint x="789" y="772"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="confidential-risk-1--confidential-risk-1-why" edge="1" parent="1" source="confidential-risk-1" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="confidential-risk-1-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="confidential-risk-2" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FDECF0;strokeColor=#E69CAC;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:19px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Потеря данных&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#A02139;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="512" y="834" as="geometry"/>
+                </mxCell>
+                <mxCell id="confidential-risk-2-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;Утрата статусов сделок требует сверки с госорганами после восстановления БД. Иначе возможна повторная продажа.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="40" y="834" as="geometry"/>
+                </mxCell>
+                <mxCell id="confidential-data--confidential-risk-2" edge="1" parent="1" source="confidential-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#5D4199;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.265;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="confidential-risk-2">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="791" y="969"/>
+                            <mxPoint x="789" y="882"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="confidential-risk-2--confidential-risk-2-why" edge="1" parent="1" source="confidential-risk-2" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="confidential-risk-2-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="confidential-risk-3" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FDECF0;strokeColor=#E69CAC;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:19px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Искажение данных&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#A02139;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="512" y="944" as="geometry"/>
+                </mxCell>
+                <mxCell id="confidential-risk-3-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;Через API одна УК может менять записи другой. Если подменить связь жильца с квартирой, счёт уйдёт постороннему.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="40" y="944" as="geometry"/>
+                </mxCell>
+                <mxCell id="confidential-data--confidential-risk-3" edge="1" parent="1" source="confidential-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#5D4199;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.475;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="confidential-risk-3">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="791" y="1048"/>
+                            <mxPoint x="789" y="992"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="confidential-risk-3--confidential-risk-3-why" edge="1" parent="1" source="confidential-risk-3" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="confidential-risk-3-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="confidential-risk-4" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FFF3DA;strokeColor=#E8BD71;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:17px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Некачественные данные&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#884500;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Значительный&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="512" y="1054" as="geometry"/>
+                </mxCell>
+                <mxCell id="confidential-risk-4-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;В разных точках регистрации могут появиться две анкеты одного покупателя. Их придётся сверять вручную до сделки.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="40" y="1054" as="geometry"/>
+                </mxCell>
+                <mxCell id="confidential-data--confidential-risk-4" edge="1" parent="1" source="confidential-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#5D4199;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.685;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="confidential-risk-4">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="791" y="1126"/>
+                            <mxPoint x="789" y="1102"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="confidential-risk-4--confidential-risk-4-why" edge="1" parent="1" source="confidential-risk-4" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="confidential-risk-4-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="confidential-risk-5" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FFF3DA;strokeColor=#E8BD71;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:17px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Обесценивание данных&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#884500;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Значительный&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="512" y="1164" as="geometry"/>
+                </mxCell>
+                <mxCell id="confidential-risk-5-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;По старому номеру телефона менеджер не сможет связаться с покупателем вовремя. Бронь может истечь до согласования сделки.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="40" y="1164" as="geometry"/>
+                </mxCell>
+                <mxCell id="confidential-data--confidential-risk-5" edge="1" parent="1" source="confidential-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#5D4199;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.91444;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="confidential-risk-5">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="791" y="1212"/>
+                            <mxPoint x="789" y="1212"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="confidential-risk-5--confidential-risk-5-why" edge="1" parent="1" source="confidential-risk-5" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="confidential-risk-5-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="secret" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=32;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=0;spacingRight=0;fillColor=#8B405B;strokeColor=none;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:22px;color:#FFFFFF;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Секретные данные&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#FFFFFF;font-weight:400;margin-top:6px;line-height:1.2&quot;&gt;Только уполномоченные лица и сервисы&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="84" width="352" x="1224" y="742" as="geometry"/>
+                </mxCell>
+                <mxCell id="secret-data" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=32;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=21;spacingRight=21;fillColor=#FFF2F6;strokeColor=#DCA4B7;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:15px;color:#8B405B;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;ВХОД В СИСТЕМУ&lt;/div&gt;&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:5px;line-height:1.24&quot;&gt;Пароли администраторов Active Directory, закрытый ключ подписи Keycloak и токены доступа.&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#8B405B;font-weight:700;margin-top:18px;line-height:1.2&quot;&gt;СЕРВИСЫ И ПАРТНЁРЫ&lt;/div&gt;&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:5px;line-height:1.24&quot;&gt;Пароли служебных учётных записей БД и ключи доступа к API управляющих компаний (УК).&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#8B405B;font-weight:700;margin-top:18px;line-height:1.2&quot;&gt;УМНЫЙ ДОМ&lt;/div&gt;&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:5px;line-height:1.24&quot;&gt;Электронные ключи, дающие право управлять замком квартиры.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="374" width="352" x="1224" y="870" as="geometry"/>
+                </mxCell>
+                <mxCell id="security--secret" edge="1" parent="1" source="security" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#8B405B;strokeWidth=3.5;startArrow=none;endArrow=block;endFill=1;endSize=9;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="secret">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1306.5" y="718"/>
+                            <mxPoint x="1400" y="718"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="secret--secret-data" edge="1" parent="1" source="secret" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8B405B;strokeWidth=2.8;startArrow=none;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="secret-data">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="secret-risk-1" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FDECF0;strokeColor=#E69CAC;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:19px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Утечка данных&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#A02139;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="1650" y="724" as="geometry"/>
+                </mxCell>
+                <mxCell id="secret-risk-1-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;Если посторонний получит действующий ключ управления замком, он сможет открыть чужую квартиру. Это прямая угроза жильцам.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="1922" y="724" as="geometry"/>
+                </mxCell>
+                <mxCell id="secret-data--secret-risk-1" edge="1" parent="1" source="secret-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#8B405B;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.09;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="secret-risk-1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1609" y="904"/>
+                            <mxPoint x="1611" y="772"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="secret-risk-1--secret-risk-1-why" edge="1" parent="1" source="secret-risk-1" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="secret-risk-1-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="secret-risk-2" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FDECF0;strokeColor=#E69CAC;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:19px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Потеря данных&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#A02139;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="1650" y="834" as="geometry"/>
+                </mxCell>
+                <mxCell id="secret-risk-2-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;При потере ключа подписи Keycloak выдача токенов может остановиться. Покупатели и собственники не смогут войти до замены ключа.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="1922" y="834" as="geometry"/>
+                </mxCell>
+                <mxCell id="secret-data--secret-risk-2" edge="1" parent="1" source="secret-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#8B405B;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.265;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="secret-risk-2">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1609" y="969"/>
+                            <mxPoint x="1611" y="882"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="secret-risk-2--secret-risk-2-why" edge="1" parent="1" source="secret-risk-2" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="secret-risk-2-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="secret-risk-3" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FDECF0;strokeColor=#E69CAC;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:19px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Искажение данных&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#A02139;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="1650" y="944" as="geometry"/>
+                </mxCell>
+                <mxCell id="secret-risk-3-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;Если заменить ключ API одной УК ключом другой, запросы могут пройти с чужими правами и изменить чужие начисления.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="1922" y="944" as="geometry"/>
+                </mxCell>
+                <mxCell id="secret-data--secret-risk-3" edge="1" parent="1" source="secret-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#8B405B;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.475;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="secret-risk-3">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1609" y="1048"/>
+                            <mxPoint x="1611" y="992"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="secret-risk-3--secret-risk-3-why" edge="1" parent="1" source="secret-risk-3" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="secret-risk-3-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="secret-risk-4" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FDECF0;strokeColor=#E69CAC;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:17px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Некачественные данные&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#A02139;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="1650" y="1054" as="geometry"/>
+                </mxCell>
+                <mxCell id="secret-risk-4-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;Если API различает УК только по ключу, выдача одного ключа двум компаниям откроет каждой доступ к чужим записям.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="1922" y="1054" as="geometry"/>
+                </mxCell>
+                <mxCell id="secret-data--secret-risk-4" edge="1" parent="1" source="secret-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#8B405B;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.685;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="secret-risk-4">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1609" y="1126"/>
+                            <mxPoint x="1611" y="1102"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="secret-risk-4--secret-risk-4-why" edge="1" parent="1" source="secret-risk-4" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="secret-risk-4-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="secret-risk-5" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=4;spacingRight=4;fillColor=#FFF3DA;strokeColor=#E8BD71;strokeWidth=1.5;shadow=0;" value="&lt;div style=&quot;font-size:17px;color:#172F45;font-weight:700;margin-top:0px;line-height:1.2&quot;&gt;Обесценивание данных&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#884500;font-weight:700;margin-top:7px;line-height:1.2&quot;&gt;Значительный&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="238" x="1650" y="1164" as="geometry"/>
+                </mxCell>
+                <mxCell id="secret-risk-5-why" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#172F45;fontSize=18;spacing=0;spacingLeft=15;spacingRight=15;fillColor=#F5F7FA;strokeColor=#DFE6EF;strokeWidth=1;shadow=0;" value="&lt;div style=&quot;font-size:18px;color:#172F45;font-weight:400;margin-top:0px;line-height:1.2&quot;&gt;Если ключ API истёк и его не заменили, приложение перестанет получать новые начисления от этой УК.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="96" width="438" x="1922" y="1164" as="geometry"/>
+                </mxCell>
+                <mxCell id="secret-data--secret-risk-5" edge="1" parent="1" source="secret-data" style="edgeStyle=none;curved=1;rounded=0;html=1;strokeColor=#8B405B;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.91444;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="secret-risk-5">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1609" y="1212"/>
+                            <mxPoint x="1611" y="1212"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="secret-risk-5--secret-risk-5-why" edge="1" parent="1" source="secret-risk-5" style="edgeStyle=none;curved=0;rounded=0;html=1;strokeColor=#8193A7;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="secret-risk-5-why">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
